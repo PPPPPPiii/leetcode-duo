@@ -2,9 +2,9 @@
 // These values are not secret; your data is protected by the passcode and the Firestore rules.
 window.FIREBASE_CONFIG = {
   apiKey: "AIzaSyDUfBk2QvoZ7_eji1K0dzBJ0siGlO7kJG4",
-  authDomain: "PASTE_PROJECT.firebaseapp.com",
-  projectId: "PASTE_PROJECT_ID",
-  storageBucket: "PASTE_PROJECT.appspot.com",
-  messagingSenderId: "PASTE_SENDER_ID",
-  appId: "PASTE_APP_ID"
+  authDomain: "leetcode-check.firebaseapp.com",
+  projectId: "leetcode-check",
+  storageBucket: "leetcode-check.firebasestorage.app",
+  messagingSenderId: "159197538553",
+  appId: "1:159197538553:web:ae28f46d29b2f12d7e9a28"
 };
